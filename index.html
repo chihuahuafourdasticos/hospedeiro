@@ -1,0 +1,81 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Link</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .fixed-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #24292e;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+        .github-link {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .github-link:hover {
+            text-decoration: underline;
+            color: #bbbbbb;
+        }
+        .download-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+        }
+        .download-link:hover {
+            transform: scale(1.1);
+        }
+        .download-icon {
+            width: 28px;
+            height: 28px;
+            vertical-align: middle;
+        }
+        .content {
+            padding-top: 80px; /* Space for the fixed bar */
+            text-align: center;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+        h1 {
+            color: #24292e;
+        }
+    </style>
+</head>
+<body>
+    <header class="fixed-bar">
+        <a href="https://chihuahuafourdasticos.github.io/G.End_FourDark/" target="_blank" rel="noopener noreferrer" class="github-link">
+            G.End_FourDark Project Page
+        </a>
+        <a href="/backup_ferramentas_texto_2025-08-11.json" download="backup_ferramentas_texto.json" class="download-link" title="Baixar o arquivo de backup">
+            <img src="download-icon.png" alt="Baixar arquivo" class="download-icon">
+        </a>
+    </header>
+
+    <main class="content">
+        <h1>Página de Demonstração</h1>
+        <p>O link para o repositório no GitHub e o botão para baixar o arquivo de backup estão fixos na barra superior.</p>
+    </main>
+
+</body>
+</html>
